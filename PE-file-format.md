@@ -1,0 +1,13 @@
+	System.Reflection.Metadata	ManagedTextSection.Serialize Line 288
+	System.Reflection.Metadata	ManagedPEBuilder.SerializeTextSection Line 176
+	System.Reflection.Metadata	ManagedPEBuilder.SerializeSection Line 115
+	Microsoft.CodeAnalysis	ExtendedPEBuilder.SerializeSection Line 80
+	System.Reflection.Metadata	PEBuilder.SerializeSections Line 134
+	System.Reflection.Metadata	PEBuilder.Serialize Line 95
+	Microsoft.CodeAnalysis	ExtendedPEBuilder.Serialize Line 86
+	Microsoft.CodeAnalysis	PeWriter.WritePeToStream Line 293
+	Microsoft.CodeAnalysis	Compilation.SerializePeToStream Line 3361
+	Microsoft.CodeAnalysis	Compilation.SerializeToPeStream Line 3260
+	Microsoft.CodeAnalysis	CommonCompiler.CompileAndEmit Line 1445
+	Microsoft.CodeAnalysis	CommonCompiler.RunCore Line 976
+	Microsoft.CodeAnalysis	CommonCompiler.Run Line 781
